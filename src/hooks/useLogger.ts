@@ -31,6 +31,7 @@ const logger: Logger = {
   error: (msg, meta) => {
     console.error(`[ERROR] ${msg}`, meta);
   },
+// tiny readability tweak
 };
 
 const LoggerContext = createContext<Logger>(logger);
