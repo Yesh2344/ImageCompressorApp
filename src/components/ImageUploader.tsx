@@ -58,6 +58,7 @@ const ImageUploader: React.FC = () => {
     }
   };
 
+// tiny readability tweak
   const handleDownload = () => {
     if (!compressedSrc) return;
     const a = document.createElement('a');
