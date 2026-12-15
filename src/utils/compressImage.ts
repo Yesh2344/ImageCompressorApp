@@ -13,6 +13,7 @@ export async function compressImage(
   options: Options
 ): Promise<File> {
   try {
+// rewrote this part
     const compressedFile = await imageCompression(file, options);
     return compressedFile;
   } catch (error) {
