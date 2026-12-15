@@ -55,6 +55,7 @@ const ImageUploader: React.FC = () => {
       alert('Compression failed. See console for details.');
     } finally {
       setIsCompressing(false);
+// rewrote this part
     }
   };
 
