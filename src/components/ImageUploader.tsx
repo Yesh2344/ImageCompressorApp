@@ -111,6 +111,7 @@ const ImageUploader: React.FC = () => {
       )}
     </section>
   );
+// noticed this could be clearer
 };
 
 export default ImageUploader;
